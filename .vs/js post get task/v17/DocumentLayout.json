@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mursa\\source\\repos\\js post get task\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2001067B-E2CC-46E6-87F7-9D01AAC7FB8E}|js post get task\\js post get task.csproj|c:\\users\\mursa\\source\\repos\\js post get task\\js post get task\\addpost.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2001067B-E2CC-46E6-87F7-9D01AAC7FB8E}|js post get task\\js post get task.csproj|solutionrelative:js post get task\\addpost.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2001067B-E2CC-46E6-87F7-9D01AAC7FB8E}|js post get task\\js post get task.csproj|c:\\users\\mursa\\source\\repos\\js post get task\\js post get task\\addpost.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2001067B-E2CC-46E6-87F7-9D01AAC7FB8E}|js post get task\\js post get task.csproj|solutionrelative:js post get task\\addpost.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2001067B-E2CC-46E6-87F7-9D01AAC7FB8E}|js post get task\\js post get task.csproj|c:\\users\\mursa\\source\\repos\\js post get task\\js post get task\\adduser.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2001067B-E2CC-46E6-87F7-9D01AAC7FB8E}|js post get task\\js post get task.csproj|solutionrelative:js post get task\\adduser.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2001067B-E2CC-46E6-87F7-9D01AAC7FB8E}|js post get task\\js post get task.csproj|c:\\users\\mursa\\source\\repos\\js post get task\\js post get task\\adduser.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2001067B-E2CC-46E6-87F7-9D01AAC7FB8E}|js post get task\\js post get task.csproj|solutionrelative:js post get task\\adduser.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2001067B-E2CC-46E6-87F7-9D01AAC7FB8E}|js post get task\\js post get task.csproj|c:\\users\\mursa\\source\\repos\\js post get task\\js post get task\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2001067B-E2CC-46E6-87F7-9D01AAC7FB8E}|js post get task\\js post get task.csproj|solutionrelative:js post get task\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2001067B-E2CC-46E6-87F7-9D01AAC7FB8E}|js post get task\\js post get task.csproj|c:\\users\\mursa\\source\\repos\\js post get task\\js post get task\\db.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2001067B-E2CC-46E6-87F7-9D01AAC7FB8E}|js post get task\\js post get task.csproj|solutionrelative:js post get task\\db.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2001067B-E2CC-46E6-87F7-9D01AAC7FB8E}|js post get task\\js post get task.csproj|c:\\users\\mursa\\source\\repos\\js post get task\\js post get task\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2001067B-E2CC-46E6-87F7-9D01AAC7FB8E}|js post get task\\js post get task.csproj|solutionrelative:js post get task\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2001067B-E2CC-46E6-87F7-9D01AAC7FB8E}|js post get task\\js post get task.csproj|c:\\users\\mursa\\source\\repos\\js post get task\\js post get task\\adduser.js||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2001067B-E2CC-46E6-87F7-9D01AAC7FB8E}|js post get task\\js post get task.csproj|solutionrelative:js post get task\\adduser.js||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddUser.js",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\js post get task\\js post get task\\AddUser.js",
+              "RelativeDocumentMoniker": "js post get task\\AddUser.js",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\js post get task\\js post get task\\AddUser.js",
+              "RelativeToolTip": "js post get task\\AddUser.js",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAwEcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-29T13:44:32.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "app.js",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\js post get task\\js post get task\\app.js",
+              "RelativeDocumentMoniker": "js post get task\\app.js",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\js post get task\\js post get task\\app.js",
+              "RelativeToolTip": "js post get task\\app.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-29T13:44:15.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.html",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\js post get task\\js post get task\\Index.html",
+              "RelativeDocumentMoniker": "js post get task\\Index.html",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\js post get task\\js post get task\\Index.html",
+              "RelativeToolTip": "js post get task\\Index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-29T13:38:23.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "db.json",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\js post get task\\js post get task\\db.json",
+              "RelativeDocumentMoniker": "js post get task\\db.json",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\js post get task\\js post get task\\db.json",
+              "RelativeToolTip": "js post get task\\db.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-29T13:38:05.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddPost.html",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\js post get task\\js post get task\\AddPost.html",
+              "RelativeDocumentMoniker": "js post get task\\AddPost.html",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\js post get task\\js post get task\\AddPost.html",
+              "RelativeToolTip": "js post get task\\AddPost.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-29T13:37:48.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddPost.js",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\js post get task\\js post get task\\AddPost.js",
+              "RelativeDocumentMoniker": "js post get task\\AddPost.js",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\js post get task\\js post get task\\AddPost.js",
+              "RelativeToolTip": "js post get task\\AddPost.js",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAwDsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-29T13:37:25.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddUser.html",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\js post get task\\js post get task\\AddUser.html",
+              "RelativeDocumentMoniker": "js post get task\\AddUser.html",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\js post get task\\js post get task\\AddUser.html",
+              "RelativeToolTip": "js post get task\\AddUser.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-29T13:36:49.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddUser.js",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\js post get task\\js post get task\\AddUser.js",
+              "RelativeDocumentMoniker": "js post get task\\AddUser.js",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\js post get task\\js post get task\\AddUser.js",
+              "RelativeToolTip": "js post get task\\AddUser.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-29T13:35:31.532Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

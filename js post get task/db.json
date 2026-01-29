@@ -1,0 +1,21 @@
+﻿{
+  "users": [
+    {
+      "id": "123",
+      "username": "Skywalker",
+      "age": "20",
+      "email": "elikbot@gmail.com",
+      "password": "f23d2x"
+    }
+ 
+  ],
+  "posts": [
+    {
+      "id": "253",
+      "title": "Title",
+      "description": "Descriptions",
+      "image": "https://picsum.photos/200/300"
+    },
+
+  ]
+}
